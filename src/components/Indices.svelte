@@ -40,7 +40,7 @@
   <!-- svelte-ignore a11y_no_static_element_interactions -->
   <div class="indices">
     {#each Object.entries(names) as [key, val] (key)}
-      {@const stock = indices[key]}
+      {const stock = $derived(indices[key])}
       <!-- svelte-ignore a11y_click_events_have_key_events -->
       <div id={key} onclick={() => mystocks.goto(stock)}>
         <span class="short">{key}</span>
