@@ -7,9 +7,11 @@
     "check": "svelte-check --tsconfig ./tsconfig.json"
   },
   "devDependencies": {
+    "@sveltejs/ts-content-mapper": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tarekraafat/autocomplete.js": "^10.2.11",
     "@tsconfig/svelte": "^5.0.9",
+    "@types/node": "^26.6.12",
     "@types/sortablejs": "^1.15.9",
     "chart.js": "^4.6.3",
     "chartjs-plugin-annotation": "^3.1.0",
